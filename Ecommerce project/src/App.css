@@ -9,7 +9,7 @@ body {
 /* Navbar */
 
 .navbar {
-  background-color: #222;
+  background-color: #111827;
   color: white;
   padding: 15px 30px;
   display: flex;
@@ -48,10 +48,35 @@ body {
   width: 100%;
   padding: 10px;
   margin-top: 15px;
-  background-color: blue;
-  color: white;
+  background-color: white;
+  color: black;
   border: none;
 }
+
+/* Login Text Button */
+
+.login-text {
+  cursor: pointer;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+
+  background-color: aqua;
+  padding: 12px 25px;
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+/* Success Message */
+
+.success-message {
+  color: green;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+
 
 /* Products */
 
@@ -98,3 +123,35 @@ body {
   padding: 20px;
   border-radius: 10px;
 }
+
+ .cart-message {
+  margin-top: 10px;
+  color: green;
+  font-weight: bold;
+}
+
+/* Search Bar */
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.search-bar input {
+  width: 400px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid gray;
+  font-size: 16px;
+}
+
+/* Not Found Message */
+
+.not-found {
+  text-align: center;
+  color: red;
+  margin-top: 30px;
+}
+
+

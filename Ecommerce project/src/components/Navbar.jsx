@@ -2,15 +2,19 @@
 
 import React from "react";
 
-function Navbar() {
+function Navbar({ cartCount }) {
   return (
     <nav className="navbar">
-      <h2>MyShop</h2>
+      <h2>VIBE CART</h2>
 
       <ul>
         <li>Home</li>
         <li>Products</li>
-        <li>Cart</li>
+
+        {/* Cart Counter */}
+        <li className="cart-icon">
+          Cart  <span>{cartCount}</span>
+        </li>
       </ul>
     </nav>
   );
